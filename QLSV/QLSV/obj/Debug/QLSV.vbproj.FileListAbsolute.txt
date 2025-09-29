@@ -1,0 +1,15 @@
+C:\HuyHoang\QLSV\QLSV\obj\Debug\QLSV.vbproj.AssemblyReference.cache
+C:\HuyHoang\QLSV\QLSV\obj\Debug\QLSV.frmQLSV.resources
+C:\HuyHoang\QLSV\QLSV\obj\Debug\QLSV.Resources.resources
+C:\HuyHoang\QLSV\QLSV\obj\Debug\QLSV.vbproj.GenerateResource.cache
+C:\HuyHoang\QLSV\QLSV\obj\Debug\QLSV.vbproj.CoreCompileInputs.cache
+C:\HuyHoang\QLSV\QLSV\bin\Debug\QLSV.exe.config
+C:\HuyHoang\QLSV\QLSV\bin\Debug\QLSV.exe
+C:\HuyHoang\QLSV\QLSV\bin\Debug\QLSV.pdb
+C:\HuyHoang\QLSV\QLSV\bin\Debug\QLSV.xml
+C:\HuyHoang\QLSV\QLSV\obj\Debug\QLSV.exe
+C:\HuyHoang\QLSV\QLSV\obj\Debug\QLSV.xml
+C:\HuyHoang\QLSV\QLSV\obj\Debug\QLSV.pdb
+C:\HuyHoang\QLSV\QLSV\obj\Debug\QLSV.exe.config
+C:\HuyHoang\QLSV\QLSV\obj\Debug\QLSV.frmBangDiem.resources
+C:\HuyHoang\QLSV\QLSV\obj\Debug\QLSV.DangNhap.resources
